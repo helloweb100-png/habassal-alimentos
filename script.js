@@ -483,7 +483,7 @@ const WHATSAPP_NUMBER = "529611660807";
     if (num && hasAnime() && !RM) {
       const o = { v: 0 };
       num.textContent = "0";
-      window.anime({ targets: o, v: 10, duration: 1800, easing: "easeOutCubic", update: () => { num.textContent = String(Math.round(o.v)); }, complete: () => { num.textContent = "10"; } });
+      window.anime({ targets: o, v: 15, duration: 1800, easing: "easeOutCubic", update: () => { num.textContent = String(Math.round(o.v)); }, complete: () => { num.textContent = "15"; } });
     }
   });
   // Respaldo: las líneas de la constelación nunca se quedan sin trazar.
