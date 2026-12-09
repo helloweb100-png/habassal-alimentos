@@ -204,6 +204,7 @@ h3{font-size:clamp(1.8rem,4vw,3rem)}
 .panel-img{position:relative;display:grid;place-items:center;margin-bottom:1.4rem;perspective:1200px}
 .p-main{max-height:420px;width:auto;max-width:100%;border-radius:14px;filter:drop-shadow(0 26px 40px var(--sh))}
 .panel-img.wide .p-main{width:100%;max-height:none}
+.p-main.p-rsv{width:min(100%,280px);aspect-ratio:853/1280}
 .tilt-card{position:relative;width:min(100%,520px);border-radius:14px;overflow:hidden;transform:rotateX(6deg) rotate(-3deg);box-shadow:0 30px 60px -18px var(--sh)}
 .tilt-card .p-main{filter:none;border-radius:0;width:100%}
 .shine::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.4) 50%,transparent 60%);transform:translateX(-120%);animation:shine 4s ease-in-out infinite}
@@ -498,6 +499,7 @@ h3{font-size:clamp(1.8rem,4vw,3rem)}
   .fx.wide .ghost-n{font-size:28vw;right:auto;left:50%;top:50%;transform:translate(calc(-50% + var(--dist,0)*-18vw),-50%);-webkit-text-stroke:1px rgba(247,241,230,.12);z-index:0}
   .fx.wide .panel-img{grid-column:1/6;margin:0;z-index:2;height:100%}
   .fx.wide .p-main{max-height:66svh}
+  .fx.wide .p-main.p-rsv{width:auto;aspect-ratio:auto}
   .fx.wide .panel-img.wide .p-main{max-height:none}
   .fx.wide .panel-img .p-main,.fx.wide .mos{transform:rotateY(calc(var(--dist,0)*-16deg))}
   .fx.wide .tilt-card{transform:rotateY(calc(var(--dist,0)*-14deg)) rotateX(8deg) rotate(-4deg)}
